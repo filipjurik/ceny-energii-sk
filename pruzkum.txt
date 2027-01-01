@@ -1,0 +1,13 @@
+
+## CHYBA https://www.urso.gov.sk/220296-sk/ceny-energii-a-vody-na-rok-2027/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+## CHYBA https://www.urso.gov.sk/cenove-rozhodnutia/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+## CHYBA https://www.urso.gov.sk/elektroenergetika-cenove-rozhodnutia/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+## CHYBA https://www.urso.gov.sk/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+## 200 https://data.urso.gov.sk/CISRES/Agenda.nsf (1402)
+
+## 404 https://data.urso.gov.sk/robots.txt (159)
+<HTML><HEAD><TITLE>Unable to Process Request</TITLE></HEAD><BODY><P>Http Status Code: 404</P><P>Reason: File not found or unable to read file</P></BODY></HTML>
