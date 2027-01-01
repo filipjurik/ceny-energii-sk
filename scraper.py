@@ -143,12 +143,14 @@ def citaj_elgas(text_bez, text_s):
             if not zhoda:
                 raise ValueError(f"v cenníku chýba riadok Dodávka {pasmo}")
             pasma[pasmo] = [round(float(c.replace(",", ".")) / 1000, 7) for c in re.findall(r"\d+,\d+", zhoda[1])]
-        if len(pasma["VT"]) != 6 or len(pasma["NT"]) != 4:
+        # SSD má sadzby DD1 až DD6, cenníky pre ZSD a VSD len DD1 až DD3
+        pocet = len(pasma["VT"])
+        if pocet not in (3, 6) or len(pasma["NT"]) != pocet - 2:
             raise ValueError(f"nečakaný počet cien: {pasma}")
         return {sadzba: [pasma["VT"][i]] + ([pasma["NT"][i - 2]] if i >= 2 else [])
-                for i, sadzba in enumerate(SADZBY)}
+                for i, sadzba in enumerate(SADZBY[:pocet])}
     bez, s = riadky(text_bez), riadky(text_s)
-    return over_dodavku({k: {"s_pomocou": s[k], "bez_pomoci": bez[k]} for k in SADZBY})
+    return over_dodavku({k: {"s_pomocou": s.get(k, []), "bez_pomoci": bez[k]} for k in bez})
 
 
 def over_dodavku(dodavka):

@@ -2,7 +2,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from scraper import citaj_dodavku, datum_ucinnosti, koncove_ceny, najdi_podla_nazvu
+from scraper import citaj_dodavku, citaj_elgas, datum_ucinnosti, koncove_ceny, najdi_podla_nazvu
 
 # riadky DD2 sú z cenníkov 2027, ostatné sadzby v teste ich napodobňujú
 def text_zse():
@@ -58,3 +58,9 @@ def test_ssd():
     assert list(v) == ["DD1", "DD2", "DD3", "DD4", "DD5", "DD6"]
     assert v["DD5"]["vt_bez_pomoci"] < v["DD3"]["vt_bez_pomoci"]  # D5 má nižšiu distribúciu
     assert v["DD3"]["mesacne_za_1A_istica_1f"] == 0.1522
+
+
+def test_elgas_tri_sadzby():
+    text = lambda vt, nt: f"Dodávka VT [€/MWh] {vt} {vt} {vt}\nDodávka NT [€/MWh] – – {nt}"
+    v = citaj_elgas(text("124,6544", "85,1520"), text("94,9000", "59,8000"))
+    assert list(v) == ["DD1", "DD2", "DD3"] and len(v["DD3"]["bez_pomoci"]) == 2
