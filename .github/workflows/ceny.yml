@@ -4,7 +4,7 @@ on:
     - cron: "17 3 * * *"
   workflow_dispatch:
   push:
-    paths: ["scraper.py", "data/distribucia.json", ".github/workflows/ceny.yml"]
+    paths: ["scraper.py", "plyn.py", "data/distribucia.json", ".github/workflows/ceny.yml"]
 permissions:
   contents: write
 jobs:
