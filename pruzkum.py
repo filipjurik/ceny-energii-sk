@@ -32,16 +32,10 @@ def cely(url, od=None, n=2600):
         out.append(f"\n## PDF {url}\n" + t[max(i,0):max(i,0)+n])
     except Exception as e:
         out.append(f"## CHYBA {url}: {str(e)[:150]}")
-E="https://www.elgas.sk/wp-content/uploads/2026/12/"
-cely(E+"Cennik_dodavky_zemneho_plynu_pre_domacnosti_bez_energopomoci_2027_18_12_K.pdf", n=3000)
-cely(E+"Regulovany_cennik_elektriny_pre_domacnosti_SSD_bez_energopomoci_2027_17_12_L.pdf", n=3500)
 G="https://www.energie2.sk/data/energie2.sk/documents/"
-cely(G+"Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf", n=3000)
-cely("https://www.magna-energia.sk/wp-content/uploads/2026/12/cennik-zranitelni-odberatelia-2027.pdf", n=4000)
-try:
-    r = requests.get("https://www.energie2.sk/cennik-elektrickej-energie/", headers=H, timeout=40)
-    out.append("## energie2 elektrina\n" + "\n".join(sorted(set(x for x in re.findall(r'href="([^"]+\.pdf)"', r.text) if re.search("cennik", x, re.I)))))
-except Exception as e:
-    out.append(str(e))
-cely("https://www.spp.sk/wp-content/uploads/2026/12/Regulovany-cennik-pre-DOM_rozh.-URSO-a-NV-od-1.1.2027-ev.-c.-RD012027.pdf", "regulovanými cenami s energopomocou", 1500)
+cely("https://www.magna-energia.sk/wp-content/uploads/2026/12/cennik-zranitelni-odberatelia-2027.pdf", n=3500)
+cely(G+"Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf", n=2500)
+cely(G+"Cennik-dodavky-elektriny-pre-odberatelov-elektriny-v-domacnosti-ktori-splnaju-narok-na-adresnu-energopomoc-Cennik-E-platny-od-01.01.2027.pdf", n=2500)
+r = requests.get("https://www.energie2.sk/cennik-plynu/", headers=H, timeout=40)
+out.append("## energie2 plyn\n" + "\n".join(sorted(set(x for x in re.findall(r'href="([^"]+\.pdf)"', r.text) if re.search("cennik", x, re.I) and "2027" in x))))
 open("pruzkum.txt", "w").write("\n".join(out) + "\n")
