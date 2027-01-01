@@ -1,0 +1,280 @@
+{
+  "dodavatelia": {
+    "ZSE": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.zse.sk/dokumenty/cennik-za-zdruzenu-dodavku-plynu-bez-adresnej-energopomoci/cennik-za-zdruzenu-dodavku-plynu-bez-adresnej-energopomoci-2027-01-01_00_00_00.pdf",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.07734,
+          "bez_pomoci": 0.09038,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.05529,
+          "bez_pomoci": 0.06894,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.0548,
+          "bez_pomoci": 0.06845,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05332,
+          "bez_pomoci": 0.06734,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.06636,
+          "bez_pomoci": 0.06636,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.06624,
+          "bez_pomoci": 0.06623,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.06132,
+          "bez_pomoci": 0.06131,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.0607,
+          "bez_pomoci": 0.0607,
+          "mesacne": 428.67
+        }
+      }
+    },
+    "SPP": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.spp.sk/wp-content/uploads/2026/12/Regulovany-cennik-pre-DOM_rozh.-URSO-a-NV-od-1.1.2027-ev.-c.-RD012027.pdf",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.08398,
+          "bez_pomoci": 0.09149,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.05578,
+          "bez_pomoci": 0.06956,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.05443,
+          "bez_pomoci": 0.06808,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05283,
+          "bez_pomoci": 0.06685,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.0639,
+          "bez_pomoci": 0.07718,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.06365,
+          "bez_pomoci": 0.07706,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.0714,
+          "bez_pomoci": 0.08013,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.07079,
+          "bez_pomoci": 0.07952,
+          "mesacne": 428.67
+        }
+      }
+    },
+    "VSE": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.vse.sk/documents/20125/2116684/esk+cenn%c3%adk+plynu+a+4427+v5.pdf/bc8b9069-0b6d-6d04-29f5-539306423be6?t=1796820940266",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.07734,
+          "bez_pomoci": 0.09038,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.05529,
+          "bez_pomoci": 0.06894,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.0548,
+          "bez_pomoci": 0.06845,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05332,
+          "bez_pomoci": 0.06734,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.06636,
+          "bez_pomoci": 0.06636,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.06624,
+          "bez_pomoci": 0.06623,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.06132,
+          "bez_pomoci": 0.06131,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.0607,
+          "bez_pomoci": 0.0607,
+          "mesacne": 428.67
+        }
+      }
+    },
+    "ELGAS": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.elgas.sk/wp-content/uploads/2026/12/Cennik_dodavky_zemneho_plynu_pre_domacnosti_bez_energopomoci_2027_18_12_K.pdf",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.08255,
+          "bez_pomoci": 0.10317,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.0556,
+          "bez_pomoci": 0.07066,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.05496,
+          "bez_pomoci": 0.06808,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05371,
+          "bez_pomoci": 0.0655,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.05231,
+          "bez_pomoci": 0.06685,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.05162,
+          "bez_pomoci": 0.06673,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.06181,
+          "bez_pomoci": 0.06181,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.06119,
+          "bez_pomoci": 0.06119,
+          "mesacne": 428.67
+        }
+      }
+    },
+    "energie2": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.energie2.sk/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.07747,
+          "bez_pomoci": 0.091,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.05574,
+          "bez_pomoci": 0.06919,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.05482,
+          "bez_pomoci": 0.06845,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05287,
+          "bez_pomoci": 0.06734,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.0516,
+          "bez_pomoci": 0.06624,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.05148,
+          "bez_pomoci": 0.06574,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.05858,
+          "bez_pomoci": 0.06082,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.05797,
+          "bez_pomoci": 0.06009,
+          "mesacne": 428.67
+        }
+      }
+    },
+    "MAGNA": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.magna-energia.sk/wp-content/uploads/2026/12/cennik-zranitelni-odberatelia-2027.pdf",
+      "sadzby": {
+        "D1": {
+          "s_pomocou": 0.07675,
+          "bez_pomoci": 0.09043,
+          "mesacne": 4.53
+        },
+        "D2": {
+          "s_pomocou": 0.05531,
+          "bez_pomoci": 0.06899,
+          "mesacne": 8.88
+        },
+        "D3": {
+          "s_pomocou": 0.05482,
+          "bez_pomoci": 0.0685,
+          "mesacne": 13.36
+        },
+        "D4": {
+          "s_pomocou": 0.05371,
+          "bez_pomoci": 0.06739,
+          "mesacne": 21.03
+        },
+        "D5": {
+          "s_pomocou": 0.05273,
+          "bez_pomoci": 0.06641,
+          "mesacne": 65.69
+        },
+        "D6": {
+          "s_pomocou": 0.05261,
+          "bez_pomoci": 0.06628,
+          "mesacne": 80.07
+        },
+        "D7": {
+          "s_pomocou": 0.04769,
+          "bez_pomoci": 0.06136,
+          "mesacne": 191.77
+        },
+        "D8": {
+          "s_pomocou": 0.04707,
+          "bez_pomoci": 0.06075,
+          "mesacne": 428.67
+        }
+      }
+    }
+  }
+}

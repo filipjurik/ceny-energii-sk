@@ -9,6 +9,33 @@
     },
     "VSE": {
       "ok": true
+    },
+    "ELGAS": {
+      "ok": false,
+      "chyba": "nečakaný počet cien: {'VT': [0.1246544, 0.1215734, 0.1276455], 'NT': [0.085152]}"
+    },
+    "energie2": {
+      "ok": true
+    }
+  },
+  "plyn": {
+    "ZSE": {
+      "ok": true
+    },
+    "SPP": {
+      "ok": true
+    },
+    "VSE": {
+      "ok": true
+    },
+    "ELGAS": {
+      "ok": true
+    },
+    "energie2": {
+      "ok": true
+    },
+    "MAGNA": {
+      "ok": true
     }
   }
 }
