@@ -110,5 +110,127 @@
         0.0043
       ]
     }
+  },
+  "elektrina": {
+    "platne_od": "2027-01-01",
+    "dph": 0.19,
+    "mesacne_dodavka": 1.5,
+    "systemove_sluzby": 0.0105,
+    "prevadzka_systemu": 0.0073025,
+    "jadrovy_fond": 0.00327,
+    "zdroj": "https://www.elgas.sk/wp-content/uploads/2026/12/Regulovany_cennik_elektriny_pre_domacnosti_ZSD_bez_energopomoci_2027_17_12_L.pdf",
+    "uzemia": {
+      "ZSD": {
+        "straty": 0.007414,
+        "sadzby": {
+          "D1": {
+            "za_kwh": 0.041529,
+            "mesacne": 1.3763
+          },
+          "D2": {
+            "za_kwh": 0.014549,
+            "mesacne": 4.774
+          },
+          "D3": {
+            "za_kwh": 0.004101,
+            "za_kwh_nt": 0.004101,
+            "za_ampér": 0.1307
+          }
+        }
+      },
+      "SSD": {
+        "straty": 0.009309,
+        "sadzby": {
+          "D1": {
+            "za_kwh": 0.04562,
+            "mesacne": 1.38
+          },
+          "D2": {
+            "za_kwh": 0.01258,
+            "mesacne": 6.72
+          },
+          "D3": {
+            "za_kwh": 0.0095,
+            "za_kwh_nt": 0.0095,
+            "za_ampér": 0.1279
+          },
+          "D4": {
+            "za_kwh": 0.0095,
+            "za_kwh_nt": 0.0095,
+            "za_ampér": 0.1279
+          },
+          "D5": {
+            "za_kwh": 0.0019,
+            "za_kwh_nt": 0.0019,
+            "za_ampér": 0.1279
+          },
+          "D6": {
+            "za_kwh": 0.0019,
+            "za_kwh_nt": 0.0019,
+            "za_ampér": 0.1279
+          }
+        },
+        "priradenie": {
+          "DD4": "D4",
+          "DD5": "D5",
+          "DD6": "D6"
+        }
+      },
+      "VSD": {
+        "straty": 0.005251,
+        "sadzby": {
+          "D1": {
+            "za_kwh": 0.050725,
+            "mesacne": 1.3412
+          },
+          "D2": {
+            "za_kwh": 0.023356,
+            "mesacne": 4.9739
+          },
+          "D3": {
+            "za_kwh": 0.008925,
+            "za_kwh_nt": 0.008925,
+            "za_ampér_3f": 0.3048
+          }
+        }
+      }
+    }
+  },
+  "plyn": {
+    "platne_od": "2027-01-01",
+    "zdroj": "https://www.elgas.sk/wp-content/uploads/2026/12/Cennik_dodavky_zemneho_plynu_pre_domacnosti_bez_energopomoci_2027_18_12_K.pdf",
+    "dph": 0.23,
+    "mesacne_dodavka": 1.5,
+    "preprava": [
+      0.00248,
+      0.00315,
+      0.00315,
+      0.00315,
+      0.00315,
+      0.00315,
+      0.00315,
+      0.00315
+    ],
+    "skladovanie": 0.0023,
+    "distribucia_mesacne": [
+      2.18,
+      5.72,
+      9.36,
+      15.6,
+      51.91,
+      63.6,
+      154.41,
+      347.01
+    ],
+    "distribucia_za_kwh": [
+      0.0291,
+      0.011,
+      0.0106,
+      0.0097,
+      0.0089,
+      0.0088,
+      0.0048,
+      0.0043
+    ]
   }
 }

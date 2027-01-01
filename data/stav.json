@@ -1,5 +1,13 @@
 {
   "kontrola": "2027-01-01",
+  "poplatky": {
+    "elektrina": {
+      "ok": true
+    },
+    "plyn": {
+      "ok": true
+    }
+  },
   "dodavatelia": {
     "ZSE": {
       "ok": true
