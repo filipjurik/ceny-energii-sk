@@ -98,7 +98,9 @@ def koncove_ceny(dodavka, poplatky, uzemie):
     dph = 1 + poplatky["dph"]
     vysledok = {}
     for sadzba, ceny in dodavka.items():
-        dist = uz["sadzby"][DISTRIBUCNA[sadzba]]
+        dist = uz["sadzby"].get(DISTRIBUCNA[sadzba])
+        if not dist:  # pre toto územie ešte nemáme poplatky
+            continue
         zaznam = {}
         for variant in ("s_pomocou", "bez_pomoci"):
             for pasmo, cena in zip(("vt", "nt"), ceny[variant]):

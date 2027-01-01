@@ -7,4 +7,4 @@ Aktualizuje sa denne cez GitHub Actions.
 - `data/stav.json` – výsledok poslednej kontroly
 - `data/distribucia.json` – distribúcia a poplatky (bez DPH), **zatiaľ zadávané ručne**
 
-Zatiaľ: ZSE a SPP, distribučné územie ZSD. Údaje sú informatívne.
+Zatiaľ: ZSE a SPP, územie ZSD (všetky sadzby) a SSD (len DD2). Údaje sú informatívne.
