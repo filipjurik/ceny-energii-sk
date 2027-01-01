@@ -47,6 +47,13 @@
             "mesacne": 1.78,
             "mesacne_za_1A_istica_1f": 0.1555
           }
+        },
+        "SSD": {
+          "DD2": {
+            "vt_s_pomocou": 0.1641,
+            "vt_bez_pomoci": 0.1982,
+            "mesacne": 9.78
+          }
         }
       }
     },
@@ -96,6 +103,13 @@
             "nt_bez_pomoci": 0.1752,
             "mesacne": 1.78,
             "mesacne_za_1A_istica_1f": 0.1555
+          }
+        },
+        "SSD": {
+          "DD2": {
+            "vt_s_pomocou": 0.151,
+            "vt_bez_pomoci": 0.1851,
+            "mesacne": 9.78
           }
         }
       }
