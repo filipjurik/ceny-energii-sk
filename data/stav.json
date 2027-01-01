@@ -11,8 +11,7 @@
       "ok": true
     },
     "ELGAS": {
-      "ok": false,
-      "chyba": "nečakaný počet cien: {'VT': [0.1246544, 0.1215734, 0.1276455], 'NT': [0.085152]}"
+      "ok": true
     },
     "energie2": {
       "ok": true

@@ -551,6 +551,96 @@
           }
         }
       }
+    },
+    "ELGAS": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.elgas.sk/wp-content/uploads/2026/12/Regulovany_cennik_elektriny_pre_domacnosti_ZSD_bez_energopomoci_2027_17_12_L.pdf",
+      "uzemia": {
+        "ZSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1976,
+            "vt_bez_pomoci": 0.2317,
+            "mesacne": 3.42
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1618,
+            "vt_bez_pomoci": 0.1959,
+            "mesacne": 7.47
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1566,
+            "nt_s_pomocou": 0.106,
+            "vt_bez_pomoci": 0.1907,
+            "nt_bez_pomoci": 0.1401,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          }
+        },
+        "SSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.2047,
+            "vt_bez_pomoci": 0.2388,
+            "mesacne": 3.43
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1617,
+            "vt_bez_pomoci": 0.1958,
+            "mesacne": 9.78
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1653,
+            "nt_s_pomocou": 0.1147,
+            "vt_bez_pomoci": 0.1994,
+            "nt_bez_pomoci": 0.1488,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.2139,
+            "nt_s_pomocou": 0.1157,
+            "vt_bez_pomoci": 0.248,
+            "nt_bez_pomoci": 0.1497,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1989,
+            "nt_s_pomocou": 0.1075,
+            "vt_bez_pomoci": 0.233,
+            "nt_bez_pomoci": 0.1416,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.2007,
+            "nt_s_pomocou": 0.1207,
+            "vt_bez_pomoci": 0.2348,
+            "nt_bez_pomoci": 0.1548,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          }
+        },
+        "VSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.2059,
+            "vt_bez_pomoci": 0.24,
+            "mesacne": 3.38
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1697,
+            "vt_bez_pomoci": 0.2038,
+            "mesacne": 7.7
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1598,
+            "nt_s_pomocou": 0.1092,
+            "vt_bez_pomoci": 0.1938,
+            "nt_bez_pomoci": 0.1433,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          }
+        }
+      }
     }
   }
 }
