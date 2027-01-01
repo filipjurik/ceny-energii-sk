@@ -50,3 +50,11 @@ def test_vsd():
     assert v["DD2"]["mesacne"] == round((1.50 + 4.9739) * 1.19, 2)
     # 3x25 A: 7,62 eura bez DPH za distribúciu
     assert abs(v["DD3"]["mesacne_za_1A_istica_3f"] / 1.19 * 25 - 7.62) < 0.01
+
+
+def test_ssd():
+    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    v = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "SSD")
+    assert list(v) == ["DD1", "DD2", "DD3", "DD4", "DD5", "DD6"]
+    assert v["DD5"]["vt_bez_pomoci"] < v["DD3"]["vt_bez_pomoci"]  # D5 má nižšiu distribúciu
+    assert v["DD3"]["mesacne_za_1A_istica_1f"] == 0.1522

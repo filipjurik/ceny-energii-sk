@@ -130,7 +130,8 @@ def koncove_ceny(dodavka, poplatky, uzemie):
     dph = 1 + poplatky["dph"]
     vysledok = {}
     for sadzba, ceny in dodavka.items():
-        dist = uz["sadzby"].get(DISTRIBUCNA[sadzba])
+        # SSD má na rozdiel od ZSD a VSD samostatné sadzby D4 až D6
+        dist = uz["sadzby"].get(uz.get("priradenie", {}).get(sadzba, DISTRIBUCNA[sadzba]))
         if not dist:  # pre toto územie ešte nemáme poplatky
             continue
         zaznam = {}
