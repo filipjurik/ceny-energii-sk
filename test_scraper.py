@@ -42,3 +42,11 @@ def test_odkaz_podla_nazvu():
     url = najdi_podla_nazvu(stranka, "https://x.sk/a", "Cenník za dodávku elektriny pre domácnosti")
     assert url == "https://x.sk/documents/novy.pdf?t=2"
     assert datum_ucinnosti("Účinný od 1. 1. 2027", dt.date(2027, 1, 1)) == dt.date(2027, 1, 1)
+
+
+def test_vsd():
+    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    v = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "VSD")
+    assert v["DD2"]["mesacne"] == round((1.50 + 4.9739) * 1.19, 2)
+    # 3x25 A: 7,62 eura bez DPH za distribúciu
+    assert abs(v["DD3"]["mesacne_za_1A_istica_3f"] / 1.19 * 25 - 7.62) < 0.01

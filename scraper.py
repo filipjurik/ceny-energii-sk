@@ -143,7 +143,10 @@ def koncove_ceny(dodavka, poplatky, uzemie):
             zaznam["mesacne"] = round((dodavka_mes + dist["mesacne"]) * dph, 2)
         else:
             zaznam["mesacne"] = round(dodavka_mes * dph, 2)
-            zaznam["mesacne_za_1A_istica_1f"] = round(dist["za_ampér"] * dph, 4)
+            # ZSD účtuje za ampér každej fázy, VSD za ampér trojfázového ističa
+            kluc = "za_ampér_3f" if "za_ampér_3f" in dist else "za_ampér"
+            faza = "3f" if kluc == "za_ampér_3f" else "1f"
+            zaznam[f"mesacne_za_1A_istica_{faza}"] = round(dist[kluc] * dph, 4)
         vysledok[sadzba] = zaznam
     return vysledok
 
