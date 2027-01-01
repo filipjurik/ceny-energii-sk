@@ -49,10 +49,47 @@
           }
         },
         "SSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1916,
+            "vt_bez_pomoci": 0.2256,
+            "mesacne": 3.43
+          },
           "DD2": {
             "vt_s_pomocou": 0.1641,
             "vt_bez_pomoci": 0.1982,
             "mesacne": 9.78
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1769,
+            "nt_s_pomocou": 0.1186,
+            "vt_bez_pomoci": 0.2111,
+            "nt_bez_pomoci": 0.1527,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1856,
+            "nt_s_pomocou": 0.1336,
+            "vt_bez_pomoci": 0.2198,
+            "nt_bez_pomoci": 0.1678,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1868,
+            "nt_s_pomocou": 0.1319,
+            "vt_bez_pomoci": 0.2208,
+            "nt_bez_pomoci": 0.1661,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1868,
+            "nt_s_pomocou": 0.1319,
+            "vt_bez_pomoci": 0.2208,
+            "nt_bez_pomoci": 0.1661,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
           }
         },
         "VSD": {
@@ -150,10 +187,47 @@
           }
         },
         "SSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1894,
+            "vt_bez_pomoci": 0.2235,
+            "mesacne": 3.43
+          },
           "DD2": {
             "vt_s_pomocou": 0.151,
             "vt_bez_pomoci": 0.1851,
             "mesacne": 9.78
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.167,
+            "nt_s_pomocou": 0.1157,
+            "vt_bez_pomoci": 0.2011,
+            "nt_bez_pomoci": 0.1498,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1714,
+            "nt_s_pomocou": 0.1187,
+            "vt_bez_pomoci": 0.2055,
+            "nt_bez_pomoci": 0.1528,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1764,
+            "nt_s_pomocou": 0.1384,
+            "vt_bez_pomoci": 0.2105,
+            "nt_bez_pomoci": 0.1725,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1828,
+            "nt_s_pomocou": 0.1407,
+            "vt_bez_pomoci": 0.2169,
+            "nt_bez_pomoci": 0.1748,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
           }
         },
         "VSD": {
@@ -251,10 +325,47 @@
           }
         },
         "SSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1916,
+            "vt_bez_pomoci": 0.2256,
+            "mesacne": 3.43
+          },
           "DD2": {
             "vt_s_pomocou": 0.1641,
             "vt_bez_pomoci": 0.1982,
             "mesacne": 9.78
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1769,
+            "nt_s_pomocou": 0.1186,
+            "vt_bez_pomoci": 0.2111,
+            "nt_bez_pomoci": 0.1527,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1856,
+            "nt_s_pomocou": 0.1336,
+            "vt_bez_pomoci": 0.2198,
+            "nt_bez_pomoci": 0.1678,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1868,
+            "nt_s_pomocou": 0.1319,
+            "vt_bez_pomoci": 0.2208,
+            "nt_bez_pomoci": 0.1661,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1868,
+            "nt_s_pomocou": 0.1319,
+            "vt_bez_pomoci": 0.2208,
+            "nt_bez_pomoci": 0.1661,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1522
           }
         },
         "VSD": {
