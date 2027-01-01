@@ -180,7 +180,8 @@ def koncove_ceny(dodavka, poplatky, uzemie):
         zaznam = {}
         for variant in ("s_pomocou", "bez_pomoci"):
             for pasmo, cena in zip(("vt", "nt"), ceny[variant]):
-                spolu = cena + dist["za_kwh"] + uz["straty"] + spolocne
+                za_kwh = dist.get("za_kwh_nt", dist["za_kwh"]) if pasmo == "nt" else dist["za_kwh"]
+                spolu = cena + za_kwh + uz["straty"] + spolocne
                 zaznam[f"{pasmo}_{variant}"] = round(spolu * dph, 4)
         dodavka_mes = poplatky["mesacne_dodavka"]
         if "mesacne" in dist:
@@ -257,12 +258,32 @@ def elektrina_elgas(dnes):
     return datum, zdroj, uzemia
 
 
+def obnov_poplatky(dnes, stav):
+    """Načíta aktuálne poplatky; ak sa to nepodarí, nechá posledné z tohto roka."""
+    import poplatky
+
+    ulozene = nacitaj("distribucia.json", {})
+    vysledok = {}
+    for druh, zdroj in poplatky.ZDROJE.items():
+        try:
+            vysledok[druh] = zdroj(dnes)
+            stav["poplatky"][druh] = {"ok": True}
+        except Exception as chyba:
+            stav["poplatky"][druh] = {"ok": False, "chyba": str(chyba)}
+            stare = ulozene.get(druh, {})
+            if stare.get("platne_od", "").startswith(str(dnes.year)):
+                vysledok[druh] = stare
+    if vysledok:
+        uloz("distribucia.json", {**ulozene, **vysledok})
+    return vysledok
+
+
 def main():
     import plyn
 
     dnes = dt.date.today()
-    poplatky = nacitaj("distribucia.json", {}).get(str(dnes.year))
-    stav = {"kontrola": dnes.isoformat(), "dodavatelia": {}, "plyn": {}}
+    stav = {"kontrola": dnes.isoformat(), "poplatky": {}, "dodavatelia": {}, "plyn": {}}
+    poplatky = obnov_poplatky(dnes, stav)
 
     zdroje = {meno: (lambda c=cfg: elektrina_z_jedneho_cennika(c, dnes)) for meno, cfg in DODAVATELIA.items()}
     zdroje["ELGAS"] = lambda: elektrina_elgas(dnes)
@@ -271,7 +292,7 @@ def main():
     def elektrina(zdroj):
         datum, url, dodavky = zdroj()
         return {"platne_od": datum.isoformat(), "zdroj": url,
-                "uzemia": {u: koncove_ceny(d, poplatky, u)
+                "uzemia": {u: koncove_ceny(d, poplatky["elektrina"], u)
                            for u, d in dodavky.items()}}
 
     def plynovy(zdroj):
@@ -283,7 +304,8 @@ def main():
         vystup = nacitaj(subor, {"dodavatelia": {}})
         for meno, zdroj in zoznam.items():
             try:
-                if not poplatky:
+                druh = "plyn" if kluc == "plyn" else "elektrina"
+                if druh not in poplatky:
                     raise ValueError(f"chýbajú distribučné poplatky na rok {dnes.year}")
                 vystup["dodavatelia"][meno] = spracuj(zdroj)
                 stav[kluc][meno] = {"ok": True}
@@ -293,7 +315,7 @@ def main():
 
     uloz("stav.json", stav)
     print(json.dumps(stav, ensure_ascii=False, indent=2))
-    vsetky = [*stav["dodavatelia"].values(), *stav["plyn"].values()]
+    vsetky = [d for k in ("poplatky", "dodavatelia", "plyn") for d in stav[k].values()]
     return 0 if all(d["ok"] for d in vsetky) else 1
 
 

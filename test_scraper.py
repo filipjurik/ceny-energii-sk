@@ -25,7 +25,7 @@ def text_spp():
 
 
 def test_koncove_ceny_dd2():
-    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    poplatky = json.loads(Path("test_data/poplatky_2027.json").read_text(encoding="utf-8"))
     zse = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "ZSD")["DD2"]
     spp = koncove_ceny(citaj_dodavku(text_spp(), "MWh"), poplatky, "ZSD")["DD2"]
     assert (zse["vt_bez_pomoci"], zse["vt_s_pomocou"], zse["mesacne"]) == (0.1983, 0.1641, 7.47)
@@ -45,7 +45,7 @@ def test_odkaz_podla_nazvu():
 
 
 def test_vsd():
-    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    poplatky = json.loads(Path("test_data/poplatky_2027.json").read_text(encoding="utf-8"))
     v = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "VSD")
     assert v["DD2"]["mesacne"] == round((1.50 + 4.9739) * 1.19, 2)
     # 3x25 A: 7,62 eura bez DPH za distribúciu
@@ -53,7 +53,7 @@ def test_vsd():
 
 
 def test_ssd():
-    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    poplatky = json.loads(Path("test_data/poplatky_2027.json").read_text(encoding="utf-8"))
     v = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "SSD")
     assert list(v) == ["DD1", "DD2", "DD3", "DD4", "DD5", "DD6"]
     assert v["DD5"]["vt_bez_pomoci"] < v["DD3"]["vt_bez_pomoci"]  # D5 má nižšiu distribúciu

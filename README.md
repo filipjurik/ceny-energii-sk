@@ -6,7 +6,10 @@ Aktualizuje sa denne cez GitHub Actions.
 - `data/elektrina.json` – ceny v €/kWh a mesačné platby v €
 - `data/plyn.json` – ceny v €/kWh a mesačné platby v €, sadzby D1 až D8
 - `data/stav.json` – výsledok poslednej kontroly
-- `data/distribucia.json` – distribúcia a poplatky (bez DPH), **zatiaľ zadávané ručne**
+- `data/distribucia.json` – distribúcia, poplatky (bez DPH) a DPH, čítané automaticky z cenníkov ELGAS
+
+Nič sa nezadáva ručne. Ak sa niektorý cenník nedá prečítať, ostanú posledné ceny, beh na GitHube skončí chybou
+a dôvod je v `data/stav.json`.
 
 ## Dodávatelia
 

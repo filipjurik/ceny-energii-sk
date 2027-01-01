@@ -5,7 +5,7 @@ from plyn import citaj_magna, citaj_zdruzeny, z_dodavky
 
 
 def poplatky():
-    return json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]["plyn"]
+    return json.loads(Path("test_data/poplatky_2027.json").read_text(encoding="utf-8"))["plyn"]
 
 
 def test_zdruzeny():
