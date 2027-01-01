@@ -13,7 +13,7 @@ a dôvod je v `data/stav.json`.
 
 ## Home Assistant
 
-1. Skopíruj priečinok `custom_components/ceny_energii_sk` do `config/custom_components/` a reštartuj Home Assistant.
+1. V HACS pridaj vlastný repozitár `https://github.com/filipjurik/ceny-energii-sk` (typ Integration), stiahni ho a reštartuj Home Assistant.
 2. Nastavenia → Zariadenia a služby → Pridať integráciu → **Ceny energií SK**.
 3. Vyber elektrinu alebo plyn, dodávateľa, sadzbu, prípadne územie, istič a energopomoc.
 
