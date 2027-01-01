@@ -113,6 +113,63 @@
           }
         }
       }
+    },
+    "VSE": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.vse.sk/documents/20125/2116369/esk+cenn%c3%adk+elektriny+dod%c3%a1vka+4883+v1.pdf/c65ae80e-1033-73f1-65bd-8423cb479d4c?t=1797945860073",
+      "uzemia": {
+        "ZSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1845,
+            "vt_bez_pomoci": 0.2185,
+            "mesacne": 3.42
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1641,
+            "vt_bez_pomoci": 0.1983,
+            "mesacne": 7.47
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1683,
+            "nt_s_pomocou": 0.1099,
+            "vt_bez_pomoci": 0.2024,
+            "nt_bez_pomoci": 0.144,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1769,
+            "nt_s_pomocou": 0.1249,
+            "vt_bez_pomoci": 0.2111,
+            "nt_bez_pomoci": 0.1591,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1872,
+            "nt_s_pomocou": 0.1323,
+            "vt_bez_pomoci": 0.2212,
+            "nt_bez_pomoci": 0.1665,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1872,
+            "nt_s_pomocou": 0.1323,
+            "vt_bez_pomoci": 0.2212,
+            "nt_bez_pomoci": 0.1665,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          }
+        },
+        "SSD": {
+          "DD2": {
+            "vt_s_pomocou": 0.1641,
+            "vt_bez_pomoci": 0.1982,
+            "mesacne": 9.78
+          }
+        }
+      }
     }
   }
 }
