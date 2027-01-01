@@ -1,0 +1,11 @@
+{
+  "kontrola": "2027-01-01",
+  "dodavatelia": {
+    "ZSE": {
+      "ok": true
+    },
+    "SPP": {
+      "ok": true
+    }
+  }
+}

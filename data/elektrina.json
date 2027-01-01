@@ -1,0 +1,104 @@
+{
+  "dodavatelia": {
+    "ZSE": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.zse.sk/dokumenty/cennik-domacnosti-ee/cennik-domacnosti-ee-2027-01-01_00_00_00.pdf",
+      "uzemia": {
+        "ZSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1845,
+            "vt_bez_pomoci": 0.2185,
+            "mesacne": 3.42
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1641,
+            "vt_bez_pomoci": 0.1983,
+            "mesacne": 7.47
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1683,
+            "nt_s_pomocou": 0.1099,
+            "vt_bez_pomoci": 0.2024,
+            "nt_bez_pomoci": 0.144,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1769,
+            "nt_s_pomocou": 0.1249,
+            "vt_bez_pomoci": 0.2111,
+            "nt_bez_pomoci": 0.1591,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1872,
+            "nt_s_pomocou": 0.1323,
+            "vt_bez_pomoci": 0.2212,
+            "nt_bez_pomoci": 0.1665,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1872,
+            "nt_s_pomocou": 0.1323,
+            "vt_bez_pomoci": 0.2212,
+            "nt_bez_pomoci": 0.1665,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          }
+        }
+      }
+    },
+    "SPP": {
+      "platne_od": "2027-01-01",
+      "zdroj": "https://www.spp.sk/wp-content/uploads/2026/12/Regulovany-cennik_dodavka-EE_pre-domacnosti-od-1.1.2027.pdf",
+      "uzemia": {
+        "ZSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1823,
+            "vt_bez_pomoci": 0.2164,
+            "mesacne": 3.42
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.1511,
+            "vt_bez_pomoci": 0.1852,
+            "mesacne": 7.47
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1583,
+            "nt_s_pomocou": 0.107,
+            "vt_bez_pomoci": 0.1924,
+            "nt_bez_pomoci": 0.1411,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1627,
+            "nt_s_pomocou": 0.11,
+            "vt_bez_pomoci": 0.1968,
+            "nt_bez_pomoci": 0.1441,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1768,
+            "nt_s_pomocou": 0.1388,
+            "vt_bez_pomoci": 0.2109,
+            "nt_bez_pomoci": 0.1729,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1832,
+            "nt_s_pomocou": 0.1411,
+            "vt_bez_pomoci": 0.2173,
+            "nt_bez_pomoci": 0.1752,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_1f": 0.1555
+          }
+        }
+      }
+    }
+  }
+}
