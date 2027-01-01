@@ -1,0 +1,28 @@
+{
+  "2027": {
+    "dph": 0.19,
+    "mesacne_dodavka": 1.5,
+    "systemove_sluzby": 0.0105,
+    "prevadzka_systemu": 0.0073025,
+    "jadrovy_fond": 0.00327,
+    "uzemia": {
+      "ZSD": {
+        "straty": 0.007414,
+        "sadzby": {
+          "D1": {
+            "mesacne": 1.3763,
+            "za_kwh": 0.041529
+          },
+          "D2": {
+            "mesacne": 4.774,
+            "za_kwh": 0.014549
+          },
+          "D3": {
+            "za_ampér": 0.1307,
+            "za_kwh": 0.004101
+          }
+        }
+      }
+    }
+  }
+}

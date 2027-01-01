@@ -1,0 +1,29 @@
+name: Ceny energii
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["scraper.py", "data/distribucia.json", ".github/workflows/ceny.yml"]
+permissions:
+  contents: write
+jobs:
+  ceny:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: scraper
+        run: python scraper.py
+        continue-on-error: true
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Aktualizacia cien"
+          git push
+      - if: steps.scraper.outcome == 'failure'
+        run: exit 1

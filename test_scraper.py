@@ -1,0 +1,31 @@
+import json
+from pathlib import Path
+
+from scraper import citaj_dodavku, koncove_ceny
+
+# riadky DD2 sú z cenníkov 2027, ostatné sadzby v teste ich napodobňujú
+def text_zse():
+    out = []
+    for vt, vts in (("0,1236", "0,1471"), ("0,0949", "0,1129")):
+        out += [f"X - DD{n} 1,50 1,79 {vt} {vts} - -" for n in (1, 2)]
+        out += [f"X - DD{n} 1,50 1,79 {vt} {vts} 0,0884 0,1052" if vt == "0,1236"
+                else f"X - DD{n} 1,50 1,79 {vt} {vts} 0,0598 0,0712" for n in (3, 4)]
+        out += [f"X - DD5, DD6 1,50 1,79 {vt} {vts} " +
+                ("0,0884 0,1052" if vt == "0,1236" else "0,0598 0,0712")]
+    return "\n".join(out)
+
+
+def text_spp():
+    out = []
+    for vt, nt in (("83,96", "57,36"), ("112,60", "86,00")):
+        out += [f"DD{n} {vt} (99,91) -" for n in (1, 2)]
+        out += [f"DD{n} {vt} (99,91) {nt} (68,26)" for n in (3, 4, 5, 6)]
+    return "\n".join(out)
+
+
+def test_koncove_ceny_dd2():
+    poplatky = json.loads(Path("data/distribucia.json").read_text(encoding="utf-8"))["2027"]
+    zse = koncove_ceny(citaj_dodavku(text_zse(), "kWh"), poplatky, "ZSD")["DD2"]
+    spp = koncove_ceny(citaj_dodavku(text_spp(), "MWh"), poplatky, "ZSD")["DD2"]
+    assert (zse["vt_bez_pomoci"], zse["vt_s_pomocou"], zse["mesacne"]) == (0.1983, 0.1641, 7.47)
+    assert (spp["vt_bez_pomoci"], spp["vt_s_pomocou"]) == (0.1852, 0.1511)
