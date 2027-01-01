@@ -1,132 +1,4 @@
 
-## PDF https://www.elgas.sk/wp-content/uploads/2026/12/Cennik_dodavky_zemneho_plynu_pre_domacnosti_bez_energopomoci_2027_18_12_K.pdf
-REGULOVANÝ CENNÍK DODÁVKY ZEMNÉHO PLYNU
-Domácnosti
-Bez adresnej energopomoci
-Účinný od 01. 01. 2027
-Tarifná skupina D1 D2 D3 D4 D5 D6 D7 D8
-Distribúcia
-Fixná mesačná platba (€/OM/mes.)
-bez DPH 2,1800 5,7200 9,3600 15,6000 51,9100 63,6000 154,4100 347,0100
-s DPH 2,6814 7,0356 11,5128 19,1880 63,8493 78,2280 189,9243 426,8223
-Sadzba za odobratý plyn (€/MWh)
-bez DPH 29,1000 11,0000 10,6000 9,7000 8,9000 8,8000 4,8000 4,3000
-s DPH 35,7930 13,5300 13,0380 11,9310 10,9470 10,8240 5,9040 5,2890
-Preprava
-Sadzba za prepravu (€/MWh)
-bez DPH 2,4800 3,1500 3,1500 3,1500 3,1500 3,1500 3,1500 3,1500
-s DPH 3,0504 3,8745 3,8745 3,8745 3,8745 3,8745 3,8745 3,8745
-Skladovanie
-Sadzba za skladovanie (€/MWh)*
-bez DPH 2,3000 2,3000 2,3000 2,3000 2,3000 2,3000 2,3000 2,3000
-s DPH 2,8290 2,8290 2,8290 2,8290 2,8290 2,8290 2,8290 2,8290
-Obchod
-Fixná mesačná sadzba (€/OM/mes.)
-bez DPH 1,5000 1,5000 1,5000 1,5000 1,5000 1,5000 1,5000 1,5000
-s DPH 1,8450 1,8450 1,8450 1,8450 1,8450 1,8450 1,8450 1,8450
-Sadzba za odobratý plyn (€/MWh)
-bez DPH 50,0000 41,0000 39,3000 38,1000 40,0000 40,0000 40,0000 40,0000
-s DPH 61,5000 50,4300 48,3390 46,8630 49,2000 49,2000 49,2000 49,2000
-Koncová cena
-Fixná mesačná sadzba (€/OM/mes.)
-bez DPH 3,6800 7,2200 10,8600 17,1000 53,4100 65,1000 155,9100 348,5100
-s DPH 4,5264 8,8806 13,3578 21,0330 65,6943 80,0730 191,7693 428,6673
-Sadzba za odobratý plyn, prepravu a skladovanie (€/MWh)
-bez DPH 83,8800 57,4500 55,3500 53,2500 54,3500 54,2500 50,2500 49,7500
-s DPH 103,1724 70,6635 68,0805 65,4975 66,8505 66,7275 61,8075 61,1925
-Ceny dodávky plynu sú v zmysle rozhodnutia Úradu pre reguláciu sieťových odvetví č. 0062/2027/P z 11. 11. 2026 pre
-ELGAS, s.r.o. Tarify za distribúciu plynu sú v zmysle rozhodnutia č. 0023/2026/P z 26. 11. 2025 pre SPP - distribúcia, a.s.
-D1 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu do 2 138 kWh vrátane.
-D2 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 2 138 kWh do 18 173 kWh vrátane.
-D3 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 18 173 kWh do 42 760 kWh vrátane.
-D4 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 42 760 kWh do 69 485 kWh vrátane.
-D5 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 69 485 kWh do 85 000 kWh vrátane.
-D6 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 85 000 kWh do 100 000 kWh vrátane.
-D7 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 100 000 kWh do 300 000 kWh vrátane.
-D8 – OM so zmluvne dohodnutým ročným množstvom distribuovaného plynu nad 300 000 kWh do 641 400 kWh vrátane.
-Poznámky a vysvetlivky: Podmienkou pre výber príslušného produktu je priznaná zodpovedajúca tarifná skupina zo
-strany PDS. Cenník už obsahuje ceny za služby obchodníka. Cena za prepravu zemného plynu je platná podľa príslušných
-rozhodnutí Úradu pre reguláciu sieťových odvetví, kde sú stanovené aj podmienky pre priznanie tarifnej skupiny
-(www.urso.gov.sk).
-OM – odb
-
-## PDF https://www.elgas.sk/wp-content/uploads/2026/12/Regulovany_cennik_elektriny_pre_domacnosti_SSD_bez_energopomoci_2027_17_12_L.pdf
-REGULOVANÝ CENNÍK DODÁVKY ELEKTRINY
-Domácnosti
-Bez adresnej energopomoci | Distribučné územie SSD
-Účinný od 01. 01. 2027
-Sadzba dodávky DD1 DD2 DD3 DD4 DD5 DD6
-Distribučná sadzba D1 D2 D3 D4 D5 D6
-Trvanie nízkej tarify – – min. min. min. min.
-8 h 8 h 20 h 22 h
-Distribúcia a regulované poplatky bez DPH
-Mesačná platba [€/OM/mes.] 1,3800 6,7200 0,1279 x Af * 0,1279 x Af * 0,1279 x Af * 0,1279 x Af *
-Distribúcia VT [€/MWh] 45,6200 12,5800 9,5000 9,5000 1,9000 1,9000
-Distribúcia NT [€/MWh] – – 9,5000 9,5000 1,9000 1,9000
-Straty [€/MWh] 9,3090 9,3090 9,3090 9,3090 9,3090 9,3090
-Prevádzkovanie systému [€/MWh] 7,3025 7,3025 7,3025 7,3025 7,3025 7,3025
-Systémové služby [€/MWh] 10,5000 10,5000 10,5000 10,5000 10,5000 10,5000
-Odvod do NJF [€/MWh] 3,2700 3,2700 3,2700 3,2700 3,2700 3,2700
-Dodávka bez DPH
-Mesačná platba [€/OM/mes.] 1,5000 1,5000 1,5000 1,5000 1,5000 1,5000
-Dodávka VT [€/MWh] 124,6544 121,5734 127,6455 168,5064 163,4812 165,0067
-Dodávka NT [€/MWh] – – 85,1520 85,9476 86,6955 97,7631
-Koncové ceny bez DPH
-Mesačná platba [€/OM/mes.] 2,8800 8,2200 1,5 + 1,5 + 1,5 + 1,5 +
-0,1279 x Af * 0,1279 x Af * 0,1279 x Af * 0,1279 x Af *
-VT [€/MWh] 200,6559 164,5349 167,527 208,3879 195,7627 197,2882
-NT [€/MWh] – – 125,0335 125,8291 118,977 130,0446
-Koncové ceny s DPH
-Mesačná platba [€/OM/mes.] 3,4272 9,7818 1,785 + 1,785 + 1,785 + 1,785 +
-0,1522 x Af * 0,1522 x Af * 0,1522 x Af * 0,1522 x Af *
-VT [€/MWh] 238,7805 238,7805 238,7805 238,7805 238,7805 238,7805
-NT [€/MWh] – – 148,7899 148,7899 148,7899 148,7899
-* Mesačná platba pri sadzbách DD3, DD4, DD5 a DD6 je súčtom pevnej mesačnej platby a mesačného koeficientu
-vynásobeného hodnotou Af.
-VT – vysoká tarifa, NT – nízka tarifa, OM – odberné miesto, NJF – Národný jadrový fond.
-Ceny dodávky elektriny sú v zmysle rozhodnutia Úradu pre reguláciu sieťových odvetví č. 0056/2027/E z 30. 11. 2026 pre
-ELGAS, s.r.o. Tarify za distribúciu elektriny a straty sú v zmysle rozhodnutia č. 0085/2027/E z 27. 11. 2026 pre
-Stredoslovenská distribučná, a.s., tarifa za systémové služby v zmysle rozhodnutia č. 0094/2027/E z 30. 11. 2026 pre
-Slovenská elektrizačná prenosová sústava, a. s.
-Zákaznícka podpora: +421 2 3268 3801 | podpora@elgas.sk www.elgas.sk strana 1 z 1
-
-## PDF https://www.energie2.sk/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf
-Cenník dodávky zemného plynu pre odberateľov v domácnosti
-Cenník A - platný od 01.01.2027
-Cena za služby obchodníka
-Fixná mesačná Fixná mesačná Sadzba za Sadzba za
-sadzba sadzba odobratý plyn odobratý plyn
-Tarifná skupina
-EUR/mesiac EUR/mesiac EUR/kWh EUR/kwh
-bez DPH s DPH bez DPH s DPH
-Tarifná skupina 1 1,5 1,845 0,0401 0,04932
-Tarifná skupina 2 1,5 1,845 0,0398 0,04895
-Tarifná skupina 3 1,5 1,845 0,0396 0,04871
-Tarifná skupina 4 1,5 1,845 0,0396 0,04871
-Tarifná skupina 5 1,5 1,845 0,0395 0,04858
-Tarifná skupina 6 1,5 1,845 0,0392 0,04822
-Tarifná skupina 7 1,5 1,845 0,0392 0,04822
-Tarifná skupina 8 1,5 1,845 0,0391 0,04809
-Cenník neobsahuje regulované ceny plynu stanovené Úradom pre reguláciu sieťových odvetví za služby
-súvisiace s distribúciou plynu, prepravou plynu a skladovaním
-Popis tarifných skupín:
-Tarifná skupina 1 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu do 2.138 kWh vrátane (približne do 200 m3 vrátane ),
-Tarifná skupina 2 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 2.138 kWh do 18 173 kWh vrátane (približne nad 200 m3 do 1700 m3 vrátane ),
-Tarifná skupina 3 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 18 173 kWh do 42 760 kWh vrátane (približne nad 1 700 m3 do 4000 m3 vrátane ),
-Tarifná skupina 4 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 42 760 kWh do 69 485 kWh vrátane (približne nad 4000 m3 do 6500 m3 vrátane ),
-Tarifná skupina 5 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 69 485 kWh do 85 000 kWh vrátane (približne nad 6500 m3 do 7951 m3 vrátane ),
-Tarifná skupina 6 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 85 000 kWh do 100 000 kWh vrátane (približne nad 7951 m3 do 9355 m3 vrátane),
-Tarifná skupina 7 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 100 000 kWh do 300 000 kWh vrátane (približne nad 9355 m3 do 28064 m3 vrátane),
-Tarifná skupina 8 – sa používa na ocenenie distribúcie plynu distribuovaného do odberného miesta so zmluvne dohodnutým ročným
-množstvom distribuovaného plynu nad 300 000 kWh do 641 000 kWh vrátane (približne nad 28064 m3 do 60000 m3 vrátane),
-
 ## PDF https://www.magna-energia.sk/wp-content/uploads/2026/12/cennik-zranitelni-odberatelia-2027.pdf
 Vybraný Cena komodity podľa ÚRSO Fakturačná cena komodity Mesačná
 Kategória zraniteľného odberateľa podľa Nariadenia Vlády SR 268 z 28. októbra 2026,
@@ -159,93 +31,76 @@ odberateľ plynu v domácnosti nie D1-D8 39,64 28,52 1,50
 odberateľ plynu mimo domácnosti, ktorý za predchádzajúci rok nepresiahol celkový ročný odber plynu 100 000 kWh nie DMP1-7 39,64 39,64 1,50
 odberateľ plynu mimo domácnosti, ktorý odoberá plyn na prevádzku zariadenia sociálnych služieb zapísaného do registra sociálnychslužieb, na prevádzku zariadenia
 sociálnoprávnej ochrany detí a sociálnej kurately, na prevádzku bytového domu s nájomnými bytmi vo vlastníctve obce alebo vyššieho územnéhocelku, ktoré sú určené na DDS1-10 - sociálne
-áno 39,64 28,52 1,50
-Plyn sociálne bývanie podľa osobitného predpisu, alebo na prevádzku bytového domu s nájomnými bytmi v rámci štátom podporovaného nájomného bývania podľa osobitného služby/nájomné byty)
-predpisu
-skupina koncových odberateľov plynu, ktorými sú vlastníci bytov a nebytových priestorov v bytovom dome, odoberajúca plyn na výrobu tepla a ohrev teplej úžitkovej vody
-pre domácnosti, zákonne zastúpená fyzickou osobou alebo právnickou osobou vykonávajúcou správu spoločného tepelného zdroja
-## energie2 elektrina
-/data/energie2.sk/documents/Cennik-dodavky-elektriny--neregulovany-odberatel-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny--neregulovany-odberatel-od-31.12.2024.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-neregulovany-odberatel-od-16.11.2026.pdf.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-neregulovany-odberatel-od-22.10.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-platny-od-31.12.2026-pre-odberatelov-mimo-cenovej-regulacie-.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-A-cele-Slovensko-od-01.01.2024_1701957593.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-A-cele-Slovensko-od-01.01.2025.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-B-cele-Slovensko-od-01.01.2024_1701957600.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-B-cele-Slovensko-od-01.01.2025.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-C-cele-Slovensko-od-01.01.2024_1701957607.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-C-cele-Slovensko-od-01.01.2025.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-R-cele-Slovensko-od-01.01.2024_1701957614.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-domacnosti-R-cele-Slovensko-od-01.01.2025.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-koncovych-odberatelov-elektriny-podla--1-pism.-b-druheho-bodu-a-pism.-d-Nariadenia-vlady-Slovenskej-republiky-2682026-Z.-z.-platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-koncovych-odberatelov-elektriny-podla--1-pism.-b-prveho-bodu-a-pism.-c-Nariadenia-vlady-Slovenskej-republiky-2682026-Z.-z.-platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-koncovych-odberatelov-elektriny-podla--2-pismena-k-piateho-a-osmeho-bodu-Zakona-o-regulacii-v-sietovych-odvetviach-platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-koncovych-odberatelov-elektriny-podla--2-pismena-k-tretieho-bodu-Zakona-o-regulacii-v-sietovych-odvetviach-platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-elektriny-v-domacnosti-ktori-splnaju-narok-na-adresnu-energopomoc-Cennik-E-platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-elektriny-v-domacnosti-ktori-splnaju-narok-na-adresnu-energopomoc-Cennik-E-platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-B--platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-B--platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-C--platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-C--platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-R--platny-od-01.01.2026.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-R--platny-od-01.01.2027.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-zranitelnych-odberatelov_-2-pismeno-k-3-od-01.01.2024.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-zranitelnych-odberatelov_-2-pismeno-k-3-od-01.01.2025.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-zranitelnych-odberatelov_-2-pismeno-k-5_8-od-01.01.2024_1702462951.pdf
-/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-zranitelnych-odberatelov_-2-pismeno-k-5_8-od-01.01.2025_1734620355.pdf
-/data/energie2.sk/documents/Cennik-sluzby-zabezpecenia-zdielania-elektriny_od-01.04.2026.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--lokalny-zdroj-platny-od-01.11.2025_1763996274.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--lokalny-zdroj-platny-od-03.03.2024.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--lokalny-zdroj-platny-od-24.02.2025_1744717457.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--domacnost-platny-od-01.11.2025_1763996063.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--domacnost-platny-od-03.03.2024.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--domacnost-platny-od-24.02.2025_1744717350.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--podnikatel-platny-od-01.11.2025_1763996165.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--podnikatel-platny-od-03.03.2024.pdf
-/data/energie2.sk/documents/Cennik-vykupu-elektriny-pre-vyrobcov-elektriny--maly-zdroj--podnikatel-platny-od-24.02.2025_1744717402.pdf
-/data/energie2.sk/documents/cennik-zoznam-sluzieb-SK-platny-od-10042025.pdf
-/data/energie2.sk/documents/poucenie-odberatela-elektriny-v-domacnosti-cennik-C.pdf
+áno 
 
-## PDF https://www.spp.sk/wp-content/uploads/2026/12/Regulovany-cennik-pre-DOM_rozh.-URSO-a-NV-od-1.1.2027-ev.-c.-RD012027.pdf
-regulovanými cenami s energopomocou:
-tabuľka č. 8
-Fixná mesačná sadzba celkom Sadzba za odobratý plynu celkom
-Druh tarify (FMS +FMS ) (SOP +SOP +SOP + SOP )
-O D O D P S
-(eur/mesiac) (eur/kWh)
-D1 4,53 0,08398
-D2 8,88 0,05578
-D3 13,36 0,05443
-D4 21,03 0,05283
-D5 65,69 0,06390
-D6 80,07 0,06365
-D7 191,77 0,07140
-D8 428,67 0,07079
-4.8. Celková regulovaná cena za dodávku plynu vrátane 23% dane z pridanej hodnoty pre
-zraniteľných odberateľov kategórie domácnosť, ktorým je dodávka plynu ocenená
-regulovanými cenami bez energopomoci:
-tabuľka č. 9
-Fixná mesačná sadzba celkom Sadzba za odobratý plynu celkom
-Druh tarify (FMS +FMS ) (SOP +SOP +SOP + SOP )
-O D O D P S
-(eur/mesiac) (eur/kWh)
-D1 4,53 0,09149
-D2 8,88 0,06956
-D3 13,36 0,06808
-D4 21,03 0,06685
-D5 65,69 0,07718
-D6 80,07 0,07706
-D7 191,77 0,08013
-D8 428,67 0,07952
-5. Pravidlá pre určenie druhu tarify
-5.1. Odberateľ si zvolí a s dodávateľom dohodne pre každé svoje odberné miesto druh tarify, a to
-podľa príslušných odberových pomerov, resp. objemu spotreby plynu. Odberateľ nie je
-oprávnený si zvoliť taký druh tarify, ktorý zjavne nezodpovedá predpokladanému množstvu
-spotreby plynu pre dotknuté odberné miesto. Sadzbami podľa odberateľom zvoleného
-a s dodávateľom dohodnutého druhu tarify bude ocenený odber plynu v tomto odbernom mieste,
-ak sa odberateľ s dodávateľom nedohodnú inak. Ak medzi dodávateľom a odberateľom došlo
-k dohode o druhu tarify v období pred nadobudnutím platnosti tohto cenníka, dodávateľ ocení
-odber plynu odberateľa
+## PDF https://www.energie2.sk/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf
+Cenník dodávky elektriny pre odberateľov elektriny v domácnosti
+Cenník A platný od 01.01.2027
+Mesačná Mesačná
+sadzba bez sadzba VT bez DPH VT s DPH NT bez DPH NT s DPH
+Sadzba
+DPH s DPH
+EUR EUR EUR/kWh EUR/kWh EUR/kWh EUR/kWh
+DD1 1,5 1,785 0,1207600 0,1437044
+DD2 1,5 1,785 0,1203173 0,1431776
+DD3 1,5 1,785 0,1200959 0,1429141 0,1003955 0,1194706
+DD4 1,5 1,785 0,1200959 0,1429141 0,1003955 0,1194706
+DD5 1,5 1,785 0,1200406 0,1428483 0,1001741 0,1192072
+DD6 1,5 1,785 0,1200406 0,1428483 0,1001741 0,1192072
+Popis sadzieb:
+DD1 - je jednopásmová sadzba pre odberné miesta s nižšou spotrebou elektriny,
+DD2 – je jednopásmová sadzba pre odberné miesta s vyššou spotrebou elektriny,
+DD3 – je dvojpásmová sadzba pre odberné miesta s nižšou spotrebou elektriny; Doba platnosti
+NT je minimálne 8 hodín denne s fixne určeným časom prevádzky v nízkom pásme v
+nepretržitom trvaní aspoň tri hodiny, blokovanie elektrických spotrebičov sa nevyžaduje,
+DD4 – je dvojpásmová sadzba pre odberné miesta s vyššou spotrebou elektriny; Doba
+platnosti NT je minimálne 8 hodín denne s blokovaním akumulačných elektrických spotrebičov
+v čase vysokého pásma,
+DD5 – je dvojpásmová sadzba pre odberné miesta s elektrickým priamovýhrevným
+vykurovaním; Doba platnosti NT je minimálne 20 hodín denne s blokovaním priamovýhrevných
+elektrických spotrebičov v čase VT,
+DD6 - je dvojpásmová sadzba pre odberné miesta s tepelným čerpadlom; Doba platnosti NT je
+minimálne 20 hodín denne s blokovaním elektrických spotrebičov na vykurovanie v čase VT,
+Uvedené ceny nezahŕňajú
+* distribučné poplatky, poplatok do Národného jadrového fondu
+
+## PDF https://www.energie2.sk/data/energie2.sk/documents/Cennik-dodavky-elektriny-pre-odberatelov-elektriny-v-domacnosti-ktori-splnaju-narok-na-adresnu-energopomoc-Cennik-E-platny-od-01.01.2027.pdf
+Cenník dodávky elektriny pre odberateľov elektriny v domácnosti ktorí
+spĺňajú nárok na adresnú energopomoc
+Cenník E platný od 01.01.2027
+Mesačná Mesačná
+sadzba bez sadzba VT bez DPH VT s DPH NT bez DPH NT s DPH
+Sadzba
+DPH s DPH
+EUR EUR EUR/kWh EUR/kWh EUR/kWh EUR/kWh
+DD1 1,5 1,785 0,0921200 0,1096228
+DD2 1,5 1,785 0,0916773 0,1090960
+DD3 1,5 1,785 0,0914559 0,1088325 0,0717555 0,0853890
+DD4 1,5 1,785 0,0914559 0,1088325 0,0717555 0,0853890
+DD5 1,5 1,785 0,0914006 0,1087667 0,0715341 0,0851256
+DD6 1,5 1,785 0,0914006 0,1087667 0,0715341 0,0851256
+Popis sadzieb:
+DD1 - je jednopásmová sadzba pre odberné miesta s nižšou spotrebou elektriny,
+DD2 – je jednopásmová sadzba pre odberné miesta s vyššou spotrebou elektriny,
+DD3 – je dvojpásmová sadzba pre odberné miesta s nižšou spotrebou elektriny; Doba platnosti
+NT je minimálne 8 hodín denne s fixne určeným časom prevádzky v nízkom pásme v
+nepretržitom trvaní aspoň tri hodiny, blokovanie elektrických spotrebičov sa nevyžaduje,
+DD4 – je dvojpásmová sadzba pre odberné miesta s vyššou spotrebou elektriny; Doba
+platnosti NT je minimálne 8 hodín denne s blokovaním akumulačných elektrických spotrebičov
+v čase vysokého pásma,
+DD5 – je dvojpásmová sadzba pre odberné miesta s elektrickým priamovýhrevným
+vykurovaním; Doba platnosti NT je minimálne 20 hodín denne s blokovaním priamovýhrevných
+elektrických spotrebičov v čase VT,
+DD6 - je dvojpásmová sadzba pre odberné miesta s tepelným čerpadlom; Doba platnosti NT je
+minimálne 20 hodín denne s blokovaním elektrických spotrebičov na vykurovanie v čase VT,
+Uvedené ceny nezahŕňajú
+* distribučné poplatky, poplatok do Národného jadrového fondu
+## energie2 plyn
+/data/energie2.sk/documents/Cennik-dodavky-plynu-pre-koncovych-odberatelov-plynu-podla--2-pism.-b-druheho-bodu-a-pism.-c-Nariadenia-vlady-Slovenskej-republiky-2682026-Z.-z.-platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-plynu-pre-koncovych-odberatelov-plynu-podla--2-pism.-b-prveho-bodu-Nariadenia-vlady-Slovenskej-republiky-2682026-Z.-z.-platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-A--platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-B--platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-C--platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-E--adresna-energopomoc-platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-dodavky-zemneho-plynu-pre-odberatelov-v-domacnosti-R--platny-od-01.01.2027.pdf
+/data/energie2.sk/documents/Cennik-poplatkov-za-sluzby-obchodnika-pre-odberatelov-plynu-mimo-regulacie-platny-od-01.01.2027.pdf
