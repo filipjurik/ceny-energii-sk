@@ -1,7 +1,8 @@
+import datetime as dt
 import json
 from pathlib import Path
 
-from scraper import citaj_dodavku, koncove_ceny
+from scraper import citaj_dodavku, datum_ucinnosti, koncove_ceny, najdi_podla_nazvu
 
 # riadky DD2 sú z cenníkov 2027, ostatné sadzby v teste ich napodobňujú
 def text_zse():
@@ -29,3 +30,15 @@ def test_koncove_ceny_dd2():
     spp = koncove_ceny(citaj_dodavku(text_spp(), "MWh"), poplatky, "ZSD")["DD2"]
     assert (zse["vt_bez_pomoci"], zse["vt_s_pomocou"], zse["mesacne"]) == (0.1983, 0.1641, 7.47)
     assert (spp["vt_bez_pomoci"], spp["vt_s_pomocou"]) == (0.1852, 0.1511)
+
+
+def test_odkaz_podla_nazvu():
+    odkaz = lambda c, t, n: f"h('a',{{'href':'/documents/{c}?t={t}','className':'cl'}},[' {n} '])"
+    stranka = ",".join([
+        odkaz("stary.pdf", 1, "Cenník za dodávku elektriny pre domácnosti"),
+        odkaz("novy.pdf", 2, "Cenník za dodávku elektriny pre domácnosti"),
+        odkaz("e.pdf", 3, "Cenník za dodávku elektriny pre domácnosti E"),
+    ])
+    url = najdi_podla_nazvu(stranka, "https://x.sk/a", "Cenník za dodávku elektriny pre domácnosti")
+    assert url == "https://x.sk/documents/novy.pdf?t=2"
+    assert datum_ucinnosti("Účinný od 1. 1. 2027", dt.date(2027, 1, 1)) == dt.date(2027, 1, 1)

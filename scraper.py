@@ -29,6 +29,12 @@ DODAVATELIA = {
         "vzor": r"Regulovany-cennik[^\"'/]*od-(?P<d>\d{1,2})\.(?P<m>\d{1,2})\.(?P<r>\d{4})\.pdf",
         "jednotka": "MWh",
     },
+    # VSE nemá dátum v názve súboru: odkaz sa hľadá podľa názvu, dátum sa číta z PDF
+    "VSE": {
+        "stranka": "https://www.vse.sk/potrebujem-poradit/cenniky/elektrina",
+        "nazov": "Cenník za dodávku elektriny pre domácnosti",
+        "jednotka": "kWh",
+    },
 }
 
 
@@ -51,6 +57,32 @@ def najdi_cennik(stranka_html, zaklad, vzor, dnes):
     if not najdene:
         raise ValueError("na stránke sa nenašiel odkaz na platný cenník")
     return max(najdene)
+
+
+def najdi_podla_nazvu(stranka_html, zaklad, nazov):
+    """Vráti url naposledy nahraného PDF, ktorého odkaz má presne daný názov."""
+    vzor = r"""'href':'(/documents/[^']+)'[^\[\]]*\[\s*'\s*""" + re.escape(nazov) + r"""\s*'"""
+    najdene = re.findall(vzor, stranka_html)
+    if not najdene:
+        raise ValueError(f"na stránke sa nenašiel odkaz '{nazov}'")
+    # parameter t v odkaze je čas nahratia súboru
+    najnovsi = max(najdene, key=lambda o: int((re.search(r"[?&]t=(\d+)", o) or [0, 0])[1]))
+    return urljoin(zaklad, html.unescape(najnovsi))
+
+
+def datum_ucinnosti(text, dnes):
+    zhoda = re.search(r"Účinný od (\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", text)
+    if not zhoda:
+        raise ValueError("v cenníku sa nenašiel dátum účinnosti")
+    datum = dt.date(int(zhoda[3]), int(zhoda[2]), int(zhoda[1]))
+    if datum > dnes:
+        raise ValueError(f"cenník platí až od {datum}")
+    return datum
+
+
+def citaj_pdf(url):
+    with pdfplumber.open(io.BytesIO(stiahni(url).content)) as pdf:
+        return "\n".join(strana.extract_text() or "" for strana in pdf.pages)
 
 
 def citaj_dodavku(text, jednotka):
@@ -134,9 +166,15 @@ def main():
     for meno, cfg in DODAVATELIA.items():
         text = ""
         try:
-            datum, url = najdi_cennik(stiahni(cfg["stranka"]).text, cfg["stranka"], cfg["vzor"], dnes)
-            with pdfplumber.open(io.BytesIO(stiahni(url).content)) as pdf:
-                text = "\n".join(strana.extract_text() or "" for strana in pdf.pages)
+            odpoved = stiahni(cfg["stranka"])
+            odpoved.encoding = "utf-8"
+            if "nazov" in cfg:
+                url = najdi_podla_nazvu(odpoved.text, cfg["stranka"], cfg["nazov"])
+                text = citaj_pdf(url)
+                datum = datum_ucinnosti(text, dnes)
+            else:
+                datum, url = najdi_cennik(odpoved.text, cfg["stranka"], cfg["vzor"], dnes)
+                text = citaj_pdf(url)
             poplatky = poplatky_roky.get(str(dnes.year))
             if not poplatky:
                 raise ValueError(f"chýbajú distribučné poplatky na rok {dnes.year}")
