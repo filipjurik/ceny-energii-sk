@@ -21,10 +21,17 @@ def odkazy(url):
         out.append(f"\n## {r.status_code} {url}\n" + "\n".join(list(dict.fromkeys(n))[:30]))
     except Exception as e:
         out.append(f"## CHYBA {url}: {str(e)[:200]}")
-pdf("https://www.zse.sk/dokumenty/cennik-za-zdruzenu-dodavku-plynu-bez-adresnej-energopomoci/cennik-za-zdruzenu-dodavku-plynu-bez-adresnej-energopomoci-2027-01-01_00_00_00.pdf")
-pdf("https://www.spp.sk/wp-content/uploads/2026/12/Regulovany-cennik-pre-DOM_rozh.-URSO-a-NV-od-1.1.2027-ev.-c.-RD012027.pdf")
-pdf("https://www.vse.sk/documents/20125/2116684/esk+cenn%c3%adk+plynu+a+4427+v5.pdf/bc8b9069-0b6d-6d04-29f5-539306423be6?t=1796820940266")
-for u in ["https://www.elgas.sk/tarify-a-ceny/elektrina/", "https://www.elgas.sk/tarify-a-ceny/plyn/", "https://www.magna-energia.sk/dokumenty/",
-          "https://www.energie2.sk/cennik-elektrickej-energie/", "https://www.energie2.sk/cennik-plynu/"]:
+B="https://www.elgas.sk/wp-content/uploads/2026/12/"
+pdf(B+"Cennik_dodavky_zemneho_plynu_pre_domacnosti_bez_energopomoci_2027_18_12_K.pdf", 1800)
+pdf(B+"Cennik_dodavky_zemneho_plynu_pre_domacnosti_s_energopomocou_2027_18_12_K.pdf", 1800)
+pdf(B+"Regulovany_cennik_elektriny_pre_domacnosti_SSD_bez_energopomoci_2027_17_12_L.pdf", 2500)
+pdf(B+"Regulovany_cennik_elektriny_pre_domacnosti_SSD_s_energopomocou_2027_17_12_L.pdf", 1500)
+pdf("https://www.magna-energia.sk/wp-content/uploads/2026/12/cennik-zranitelni-odberatelia-2027.pdf", 5000)
+for u in ["https://www.magna-energia.sk/domacnosti/", "https://www.magna-energia.sk/", "https://www.energie2.sk/domacnosti/", "https://www.energie2.sk/vas-dodavatel-elektriny-a-plynu/", "https://www.energie2.sk/cenniky/", "https://www.sse.sk/", "https://www.sse.sk/domacnosti"]:
     odkazy(u)
+    try:
+        r = requests.get(u, headers=H, timeout=30)
+        out += sorted(set(re.findall(r'href=["\']([^"\']*cenni[^"\']*)', r.text, re.I)))[:15]
+    except Exception:
+        pass
 open("pruzkum.txt", "w").write("\n".join(out) + "\n")
