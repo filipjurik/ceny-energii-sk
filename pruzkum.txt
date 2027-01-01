@@ -1,13 +1,55 @@
+## 200 https://data.urso.gov.sk/CISRES/Agenda.nsf
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
 
-## CHYBA https://www.urso.gov.sk/220296-sk/ceny-energii-a-vody-na-rok-2027/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+<script language="JavaScript" type="text/javascript">
+<!-- 
+document._domino_target = "_self";
+function _doClick(v, o, t) {
+  var returnValue = false;
+  var url="/CISRES/Agenda.nsf?OpenDatabase&Click=" + v;
+  if (o.href != null) {
+    o.href = url;
+    returnValue = true;
+  } else {
+    if (t == null)
+      t = document._domino_target;
+    window.open(url, t);
+  }
+  return returnValue;
+}
+// -->
+</script>
+</head>
+<body text="#000000" bgcolor="#FFFFFF">
 
-## CHYBA https://www.urso.gov.sk/cenove-rozhodnutia/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+<form action=""><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="verify-v1" content="T8MixgPiOL6gPgmq0c3xnsGvHBds8fMYKqi8Oj5kT1E=" /><title id="title">Úrad pre reguláciu sieťových odvetví - Údaje o úrade</title><meta name="keywords" content="urad, urad pre regulaciu, urad pre regulaciu sietových odvetví" /><meta name="description" content="Popis pôsobnosti Úrad pre reguláciu sieťových odvetví" /><meta name="author" content="" /><meta name="robots" content="index,follow" /><link rel="shortcut icon" href="files/favicon.ico" />
+<meta http-equiv="refresh" content="0;url=https://www.urso.gov.sk/"> 
+</head>
+<html>
+<body></body>
+</html></form>
+</body>
+</html>
 
-## CHYBA https://www.urso.gov.sk/elektroenergetika-cenove-rozhodnutia/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+## 404 https://data.urso.gov.sk/CISRES/Agenda.nsf/$defaultview?ReadViewEntries&count=5
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Error</title></head>
+<body text="#000000">
+<h1>Error 404</h1>HTTP Web Server: Couldn't find design note</body>
+</html>
 
-## CHYBA https://www.urso.gov.sk/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-
-## 200 https://data.urso.gov.sk/CISRES/Agenda.nsf (1402)
-
-## 404 https://data.urso.gov.sk/robots.txt (159)
-<HTML><HEAD><TITLE>Unable to Process Request</TITLE></HEAD><BODY><P>Http Status Code: 404</P><P>Reason: File not found or unable to read file</P></BODY></HTML>
+## 404 https://data.urso.gov.sk/CISRES/Agenda.nsf/$defaultview?SearchView&Query=Stredoslovensk%C3%A1%20energetika&count=20
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Error</title></head>
+<body text="#000000">
+<h1>Error 404</h1>HTTP Web Server: Couldn't find design note</body>
+</html>
