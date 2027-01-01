@@ -11,6 +11,15 @@ Aktualizuje sa denne cez GitHub Actions.
 Nič sa nezadáva ručne. Ak sa niektorý cenník nedá prečítať, ostanú posledné ceny, beh na GitHube skončí chybou
 a dôvod je v `data/stav.json`.
 
+## Home Assistant
+
+1. Skopíruj priečinok `custom_components/ceny_energii_sk` do `config/custom_components/` a reštartuj Home Assistant.
+2. Nastavenia → Zariadenia a služby → Pridať integráciu → **Ceny energií SK**.
+3. Vyber elektrinu alebo plyn, dodávateľa, sadzbu, prípadne územie, istič a energopomoc.
+
+Senzory: cena VT, cena NT (dvojtarifné sadzby), pri plyne cena (všetko €/kWh s DPH) a mesačný poplatok (€).
+Nastavenie sa mení cez ponuku integrácie → Prekonfigurovať.
+
 ## Dodávatelia
 
 - Elektrina: ZSE, SPP, VSE, ELGAS, energie2 (územia ZSD, SSD, VSD)

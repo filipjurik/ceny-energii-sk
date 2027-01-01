@@ -1,0 +1,63 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ceny energií SK",
+        "menu_options": {
+          "elektrina": "Elektrina",
+          "plyn": "Plyn"
+        }
+      },
+      "dodavatel": {
+        "title": "Dodávateľ",
+        "data": {
+          "dodavatel": "Dodávateľ",
+          "uzemie": "Distribučné územie"
+        }
+      },
+      "sadzba": {
+        "title": "Sadzba",
+        "data": {
+          "sadzba": "Sadzba (nájdeš ju na faktúre)",
+          "energopomoc": "Mám nárok na adresnú energopomoc"
+        }
+      },
+      "istic": {
+        "title": "Hlavný istič",
+        "description": "Pri tejto sadzbe sa mesačný poplatok počíta podľa ističa pred elektromerom.",
+        "data": {
+          "istic": "Hodnota ističa",
+          "fazy": "Počet fáz"
+        }
+      }
+    },
+    "abort": {
+      "nedostupne": "Nepodarilo sa stiahnuť ceny z GitHubu.",
+      "reconfigure_successful": "Nastavenie bolo zmenené."
+    }
+  },
+  "selector": {
+    "fazy": {
+      "options": {
+        "1": "1 fáza",
+        "3": "3 fázy"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cena_vt": {
+        "name": "Cena VT"
+      },
+      "cena_nt": {
+        "name": "Cena NT"
+      },
+      "cena": {
+        "name": "Cena"
+      },
+      "mesacne": {
+        "name": "Mesačný poplatok"
+      }
+    }
+  }
+}

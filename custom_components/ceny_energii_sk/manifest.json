@@ -1,0 +1,11 @@
+{
+  "domain": "ceny_energii_sk",
+  "name": "Ceny energií SK",
+  "codeowners": ["@filipjurik"],
+  "config_flow": true,
+  "documentation": "https://github.com/filipjurik/ceny-energii-sk",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/filipjurik/ceny-energii-sk/issues",
+  "version": "1.0.0"
+}
