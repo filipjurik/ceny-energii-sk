@@ -54,6 +54,50 @@
             "vt_bez_pomoci": 0.1982,
             "mesacne": 9.78
           }
+        },
+        "VSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1928,
+            "vt_bez_pomoci": 0.2269,
+            "mesacne": 3.38
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.172,
+            "vt_bez_pomoci": 0.2062,
+            "mesacne": 7.7
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1714,
+            "nt_s_pomocou": 0.1131,
+            "vt_bez_pomoci": 0.2056,
+            "nt_bez_pomoci": 0.1471,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1801,
+            "nt_s_pomocou": 0.1281,
+            "vt_bez_pomoci": 0.2143,
+            "nt_bez_pomoci": 0.1623,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1903,
+            "nt_s_pomocou": 0.1355,
+            "vt_bez_pomoci": 0.2244,
+            "nt_bez_pomoci": 0.1696,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1903,
+            "nt_s_pomocou": 0.1355,
+            "vt_bez_pomoci": 0.2244,
+            "nt_bez_pomoci": 0.1696,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          }
         }
       }
     },
@@ -111,6 +155,50 @@
             "vt_bez_pomoci": 0.1851,
             "mesacne": 9.78
           }
+        },
+        "VSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1906,
+            "vt_bez_pomoci": 0.2247,
+            "mesacne": 3.38
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.159,
+            "vt_bez_pomoci": 0.1931,
+            "mesacne": 7.7
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1615,
+            "nt_s_pomocou": 0.1102,
+            "vt_bez_pomoci": 0.1956,
+            "nt_bez_pomoci": 0.1443,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1659,
+            "nt_s_pomocou": 0.1132,
+            "vt_bez_pomoci": 0.2,
+            "nt_bez_pomoci": 0.1473,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1799,
+            "nt_s_pomocou": 0.142,
+            "vt_bez_pomoci": 0.214,
+            "nt_bez_pomoci": 0.1761,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1864,
+            "nt_s_pomocou": 0.1442,
+            "vt_bez_pomoci": 0.2204,
+            "nt_bez_pomoci": 0.1783,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          }
         }
       }
     },
@@ -167,6 +255,50 @@
             "vt_s_pomocou": 0.1641,
             "vt_bez_pomoci": 0.1982,
             "mesacne": 9.78
+          }
+        },
+        "VSD": {
+          "DD1": {
+            "vt_s_pomocou": 0.1928,
+            "vt_bez_pomoci": 0.2269,
+            "mesacne": 3.38
+          },
+          "DD2": {
+            "vt_s_pomocou": 0.172,
+            "vt_bez_pomoci": 0.2062,
+            "mesacne": 7.7
+          },
+          "DD3": {
+            "vt_s_pomocou": 0.1714,
+            "nt_s_pomocou": 0.1131,
+            "vt_bez_pomoci": 0.2056,
+            "nt_bez_pomoci": 0.1471,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD4": {
+            "vt_s_pomocou": 0.1801,
+            "nt_s_pomocou": 0.1281,
+            "vt_bez_pomoci": 0.2143,
+            "nt_bez_pomoci": 0.1623,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD5": {
+            "vt_s_pomocou": 0.1903,
+            "nt_s_pomocou": 0.1355,
+            "vt_bez_pomoci": 0.2244,
+            "nt_bez_pomoci": 0.1696,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
+          },
+          "DD6": {
+            "vt_s_pomocou": 0.1903,
+            "nt_s_pomocou": 0.1355,
+            "vt_bez_pomoci": 0.2244,
+            "nt_bez_pomoci": 0.1696,
+            "mesacne": 1.78,
+            "mesacne_za_1A_istica_3f": 0.3627
           }
         }
       }
